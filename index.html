@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Part Picker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>PC Part Picker</h1>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Select Your Budget</h2>
+            <select id="budgetSelect">
+                <option value="low">Low ($400–$700)</option>
+                <option value="mid">Mid ($800–$1500)</option>
+                <option value="high">High ($1600+)</option>
+            </select>
+        </section>
+
+        <section class="card">
+            <h2>Select a Category</h2>
+            <select id="categorySelect">
+                <option value="cpu">CPU</option>
+                <option value="gpu">Graphics Card</option>
+                <option value="ram">RAM</option>
+                <option value="storage">Storage</option>
+                <option value="motherboard">Motherboard</option>
+                <option value="psu">Power Supply</option>
+                <option value="case">Case</option>
+            </select>
+        </section>
+
+        <section class="card">
+            <h2>Available Parts</h2>
+            <ul id="availableParts"></ul>
+        </section>
+
+        <section class="card">
+            <h2>Your Build</h2>
+            <ul id="selectedParts"></ul>
+        </section>
+
+        <section class="card total-box">
+            <h2>Total: $<span id="totalPrice">0.00</span></h2>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Your PC Part Picker</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
